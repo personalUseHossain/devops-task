@@ -5,3 +5,7 @@ __pycache__/
 .coverage
 coverage.xml
 .env
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
