@@ -10,3 +10,13 @@ variable "environment" {
     error_message = "Use staging or production."
   }
 }
+
+variable "instance_type" {
+  type    = string
+  default = "t3.micro"
+}
+
+variable "image_tag" {
+  type    = string
+  default = "0.1.0"
+}
