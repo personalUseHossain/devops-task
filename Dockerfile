@@ -1,5 +1,6 @@
 # Stage 1: install dependencies
 FROM python:3.13.18-alpine3.24 AS builder
+WORKDIR /build
 RUN python -m venv /venv
 COPY requirements.txt .
 RUN /venv/bin/pip install --no-cache-dir -r requirements.txt
